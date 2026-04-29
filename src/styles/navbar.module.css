@@ -1,0 +1,120 @@
+/* Navbar Container */
+.navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background: linear-gradient(135deg, #22ce3c, #1e293b);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo */
+.logo a {
+  font-size: 26px;
+  font-weight: bold;
+  color: #23522c;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.logo a:hover {
+  color: #0ea5e9;
+  transform: scale(1.05);
+  
+}
+
+/* Search Form */
+.searchForm {
+  display: flex;
+  width: 60%;
+  align-items: center;
+  background: #5bc17b;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #334155;
+}
+
+/* Input */
+.searchInput {
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  background: transparent;
+  color: #fff;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Button */
+.searchButton {
+  background: #1fae39;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #000;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.searchButton:hover {
+  background: #0ea5e9;
+}
+
+/* Nav Links */
+.navLinks {
+  display: flex;
+  gap: 25px;
+}
+
+.navLinks a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover underline animation */
+.navLinks a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+.navLinks a:hover {
+  color: #492fdf;
+}
+
+.navLinks a:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .searchInput {
+    width: 100%;
+  }
+
+  .navLinks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}

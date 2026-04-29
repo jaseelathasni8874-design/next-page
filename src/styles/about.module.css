@@ -1,0 +1,32 @@
+.container {
+  padding: 40px;
+ 
+  margin: auto;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.subtitle {
+  margin-top: 25px;
+  font-size: 22px;
+}
+
+.text {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
